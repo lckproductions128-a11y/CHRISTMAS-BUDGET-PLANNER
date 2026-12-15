@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christmas Budget Planner — 31-Page Printable Workbook | LCK Productions</title>
+  <meta name="description" content="Celebrate the true meaning of Christmas without financial stress. The 31-page Christmas Budget Planner by LCK Productions helps you plan with purpose, track every dollar, and celebrate with a grateful heart. Only $14." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #fdf6f3;
+      --bg-alt: #f7e6e0;
+      --surface: #fffaf8;
+      --surface-2: #f9ece7;
+      --ink: #2a0a0d;
+      --ink-muted: #5c2d33;
+      --burgundy: #5b0e14;
+      --burgundy-deep: #3d060a;
+      --burgundy-light: #7a1c24;
+      --rose: #c98488;
+      --blush: #f3cfd0;
+      --gold: #c59b4d;
+      --gold-bright: #e2be71;
+      --gold-dark: #8f6a28;
+      --border: rgba(197, 155, 77, 0.35);
+      --card-shadow: 0 20px 50px -20px rgba(61, 6, 10, 0.18);
+      --gold-gradient: linear-gradient(135deg, #9a722b 0%, #e6c57a 38%, #c59b4d 65%, #8c6320 100%);
+      --burgundy-gradient: linear-gradient(155deg, #42070c 0%, #611017 48%, #3b0509 100%);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #160406;
+      --bg-alt: #1f070a;
+      --surface: #24090c;
+      --surface-2: #2e0d11;
+      --ink: #fbf0ec;
+      --ink-muted: #d6b2b5;
+      --burgundy: #7c1922;
+      --burgundy-deep: #120304;
+      --burgundy-light: #a12b36;
+      --rose: #dd9a9e;
+      --blush: #4b181e;
+      --gold: #dfb96c;
+      --gold-bright: #f1d694;
+      --gold-dark: #b58a3c;
+      --border: rgba(223, 185, 108, 0.28);
+      --card-shadow: 0 22px 55px -20px rgba(0, 0, 0, 0.65);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    .font-serif-lux {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .font-script {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    .gold-text {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .gold-border {
+      border: 1px solid var(--border);
+    }
+
+    .luxury-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--card-shadow);
+      position: relative;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.35s ease;
+    }
+    .luxury-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .ornament-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      color: var(--gold);
+      font-size: 0.85rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+    }
+    .ornament-line::before,
+    .ornament-line::after {
+      content: "";
+      height: 1px;
+      width: 64px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .planner-cover {
+      background:
+        radial-gradient(circle at 50% 38%, rgba(226, 190, 113, 0.18), transparent 45%),
+        radial-gradient(circle at 20% 85%, rgba(226, 190, 113, 0.08), transparent 35%),
+        linear-gradient(160deg, #5c0c12 0%, #44070b 52%, #2d0306 100%);
+      border: 2px solid var(--gold);
+      position: relative;
+      box-shadow:
+        0 30px 70px -22px rgba(45, 3, 6, 0.75),
+        inset 0 0 0 6px #42070b,
+        inset 0 0 0 7px rgba(197, 155, 77, 0.55);
+      overflow: hidden;
+    }
+    .planner-cover::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(rgba(226, 190, 113, 0.08) 1px, transparent 1px),
+        radial-gradient(rgba(0, 0, 0, 0.18) 1px, transparent 1px);
+      background-size: 24px 24px, 36px 36px;
+      background-position: 0 0, 12px 12px;
+      pointer-events: none;
+      opacity: 0.65;
+    }
+
+    .star-wrap {
+      filter: drop-shadow(0 0 14px rgba(226, 190, 113, 0.65));
+    }
+
+    .reflection-sheet {
+      background:
+        radial-gradient(circle at 0% 0%, rgba(247, 230, 224, 0.95), transparent 40%),
+        radial-gradient(circle at 100% 0%, rgba(243, 207, 208, 0.75), transparent 40%),
+        radial-gradient(circle at 0% 100%, rgba(243, 207, 208, 0.8), transparent 42%),
+        radial-gradient(circle at 100% 100%, rgba(247, 230, 224, 0.95), transparent 40%),
+        #fffdfc;
+      border: 2px solid var(--gold);
+      color: #3a1518;
+      box-shadow: 0 24px 60px -22px rgba(61, 6, 10, 0.32);
+      position: relative;
+    }
+    .lined-paper {
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 27px,
+        rgba(197, 155, 77, 0.35) 27px,
+        rgba(197, 155, 77, 0.35) 28px
+      );
+      height: 112px;
+    }
+
+    .dashboard-mock {
+      background: linear-gradient(180deg, #fff7f6 0%, #f9dfe1 100%);
+      border: 2px solid var(--gold);
+      color: #360b0f;
+      box-shadow: 0 24px 60px -22px rgba(61, 6, 10, 0.35);
+    }
+
+    .btn-gold {
+      background: var(--gold-gradient);
+      color: #2a070a;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      box-shadow: 0 12px 30px -8px rgba(197, 155, 77, 0.65);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 18px 38px -8px rgba(197, 155, 77, 0.8);
+    }
+    .btn-burgundy {
+      background: var(--burgundy-gradient);
+      color: #f8e6c3;
+      border: 1px solid var(--gold);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-burgundy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px -10px rgba(91, 14, 20, 0.65);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body class="antialiased selection:bg-[#c59b4d] selection:text-[#2a070a]">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="w-full py-2.5 px-4 text-center text-xs tracking-[0.22em] uppercase font-medium" style="background: var(--burgundy-gradient); color: #f4dca8; border-bottom: 1px solid var(--border);">
+    ✦ Instant Digital Download &nbsp;•&nbsp; 31-Page Faith-Inspired Printable Workbook &nbsp;•&nbsp; Only $14 &nbsp;•&nbsp; LCK Productions ✦
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background: color-mix(in srgb, var(--bg) 88%, transparent); border-color: var(--border);">
+    <div class="max-w-6xl mx-auto px-5 py-3.5 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 no-underline">
+        <span class="w-9 h-9 rounded-full flex items-center justify-center border" style="border-color: var(--gold); background: var(--burgundy); color: var(--gold-bright);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2l2.2 6.4L21 10l-5.4 3.8L17.5 21 12 17.3 6.5 21l1.9-7.2L3 10l6.8-1.6L12 2z"/>
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <span class="block font-display font-bold text-base tracking-wide" style="color: var(--ink);">LCK Productions</span>
+          <span class="block text-[10px] uppercase tracking-[0.25em]" style="color: var(--gold-dark);">Faith • Purpose • Celebration</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium" style="color: var(--ink-muted);">
+        <a href="#inside" class="hover:opacity-75 transition">What's Inside</a>
+        <a href="#preview" class="hover:opacity-75 transition">Preview</a>
+        <a href="#who" class="hover:opacity-75 transition">Who It's For</a>
+        <a href="#faq" class="hover:opacity-75 transition">FAQ &amp; Policy</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="theme-toggle" type="button" aria-label="Toggle light and dark mode" class="w-9 h-9 rounded-full border flex items-center justify-center transition hover:scale-105" style="border-color: var(--border); background: var(--surface); color: var(--ink);">
+          <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+
+        <a href="https://lckproductions.gumroad.com/l/zwhujg" class="btn-gold hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs uppercase tracking-widest no-underline">
+          <span>Get Instant Access</span>
+          <span class="opacity-80">•</span>
+          <span>$14</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main id="top">
+    <section class="relative py-14 md:py-24 px-5 overflow-hidden">
+      <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 reveal visible">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs uppercase tracking-[0.22em] mb-6 border" style="border-color: var(--border); background: var(--surface); color: var(--burgundy-light);">
+            <span>✦ Isaiah 9:6 Inspired Edition</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] mb-6" style="color: var(--ink);">
+            Celebrate the Season <br />
+            <span class="gold-text">Without the Financial Stress</span>
+          </h1>
+
+          <p class="font-serif-lux text-xl sm:text-2xl leading-relaxed mb-7" style="color: var(--ink-muted);">
+            The holidays are meant for joy, connection, and reflection—not anxiety over receipts. The <strong>Christmas Budget Planner</strong> is a thoughtfully crafted <strong>31-page printable workbook</strong> designed to help you take control of your holiday spending while keeping Christ at the center of your celebrations.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 mb-8">
+            <a href="https://lckproductions.gumroad.com/l/zwhujg" class="btn-gold inline-flex items-center gap-3 px-8 py-4 rounded-full text-sm uppercase tracking-widest no-underline">
+              <span>Download the 31-Page Planner</span>
+              <span>—</span>
+              <span>$14</span>
+            </a>
+            <a href="#inside" class="btn-burgundy inline-flex items-center gap-2 px-7 py-4 rounded-full text-sm uppercase tracking-widest no-underline">
+              Explore What's Inside
+            </a>
+          </div>
+
+          <!-- Trust badges -->
+          <div class="grid sm:grid-cols-3 gap-4 pt-6 border-t" style="border-color: var(--border);">
+            <div class="flex items-start gap-3">
+              <span class="text-lg" style="color: var(--gold);">✧</span>
+              <div>
+                <p class="font-semibold text-sm" style="color: var(--ink);">31 Printable Pages</p>
+                <p class="text-xs" style="color: var(--ink-muted);">High-resolution PDF ready for home or print shop</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-lg" style="color: var(--gold);">✧</span>
+              <div>
+                <p class="font-semibold text-sm" style="color: var(--ink);">Christ-Centered Focus</p>
+                <p class="text-xs" style="color: var(--ink-muted);">Rooted in gratitude, generosity &amp; Isaiah 9:6</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-lg" style="color: var(--gold);">✧</span>
+              <div>
+                <p class="font-semibold text-sm" style="color: var(--ink);">Instant Delivery</p>
+                <p class="text-xs" style="color: var(--ink-muted);">Download immediately after secure checkout</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual: Cover Mockup -->
+        <div class="lg:col-span-5 reveal visible">
+          <div class="relative max-w-sm mx-auto">
+            <div class="absolute -inset-4 rounded-3xl opacity-40 blur-2xl" style="background: radial-gradient(circle, var(--gold) 0%, transparent 70%);"></div>
+
+            <div class="planner-cover rounded-2xl p-7 sm:p-9 text-center text-[#f6e2b3] relative z-10">
+              <p class="font-serif-lux text-sm sm:text-base italic leading-snug mb-1">
+                “For unto us a child is born, unto us a son is given... And the government shall be upon his shoulder...”
+              </p>
+              <p class="font-serif-lux text-xs tracking-[0.2em] mb-6 opacity-90">— Isaiah 9:6 —</p>
+
+              <!-- Star -->
+              <div class="star-wrap flex justify-center my-4">
+                <svg width="64" height="64" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                  <path d="M50 2 L58 38 L96 50 L58 62 L50 98 L42 62 L4 50 L42 38 Z" fill="#e8c77b"/>
+                  <path d="M50 16 L55 42 L84 50 L55 58 L50 84 L45 58 L16 50 L45 42 Z" fill="#c59b4d"/>
+                  <path d="M50 34 L53 47 L66 50 L53 53 L50 66 L47 53 L34 50 L47 47 Z" fill="#fff1cc"/>
+                </svg>
+              </div>
+
+              <!-- Three Crosses Hill -->
+              <div class="flex flex-col items-center mb-4">
+                <svg width="130" height="44" viewBox="0 0 140 48" fill="none" aria-hidden="true">
+                  <path d="M8 42 Q70 28 132 42" stroke="#e8c77b" stroke-width="2" fill="none"/>
+                  <path d="M70 8 V42 M60 18 H80" stroke="#f3d793" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M44 22 V40 M38 29 H50" stroke="#e8c77b" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M96 22 V40 M90 29 H102" stroke="#e8c77b" stroke-width="2.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <p class="font-script text-5xl sm:text-6xl leading-none mb-2 gold-text">Christmas</p>
+              <p class="font-display text-sm sm:text-base tracking-[0.32em] uppercase text-[#f6e2b3]">Budget Planner</p>
+
+              <div class="mt-10 flex items-end justify-between opacity-85 text-[#e8c77b] text-xs font-serif-lux tracking-widest">
+                <span>✦</span>
+                <span>31-Page Printable PDF</span>
+                <span>✦</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SCRIPTURE BANNER -->
+    <section class="py-12 px-5" style="background: var(--burgundy-gradient); color: #f7e3b5;">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="font-script text-3xl sm:text-4xl gold-text mb-3">Plan with purpose. Give with love.</p>
+        <p class="font-serif-lux text-lg sm:text-xl italic opacity-90">
+          “You planned with purpose, you gave with love, and you celebrated with a grateful heart.”
+        </p>
+      </div>
+    </section>
+
+    <!-- WHAT'S INSIDE -->
+    <section id="inside" class="py-20 px-5">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="ornament-line mb-3">Inside the Workbook</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mb-4" style="color: var(--ink);">
+            Everything You Need for a Peaceful, Debt-Free Christmas
+          </h2>
+          <p class="font-serif-lux text-xl" style="color: var(--ink-muted);">
+            Thirty-one thoughtfully organized pages guide you from early savings goals to end-of-season gratitude.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <article class="luxury-card rounded-2xl p-7 reveal">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-5 border" style="border-color: var(--gold); background: var(--surface-2); color: var(--burgundy-light); font-weight: 700;">01</div>
+            <h3 class="font-display text-xl font-bold mb-2" style="color: var(--ink);">Faith-Centered Cover &amp; Introduction</h3>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+              Inspired by Isaiah 9:6 with the Star of Bethlehem and Calvary crosses, setting a peaceful, Christ-centered tone for your entire holiday season.
+            </p>
+          </article>
+
+          <article class="luxury-card rounded-2xl p-7 reveal">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-5 border" style="border-color: var(--gold); background: var(--surface-2); color: var(--burgundy-light); font-weight: 700;">02</div>
+            <h3 class="font-display text-xl font-bold mb-2" style="color: var(--ink);">Complete Budget Dashboard</h3>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+              Set your Total Budget, Savings Goal, and Deadline, then track Planned vs. Actual spending across 8 categories: Gifts, Decorations, Food &amp; Drinks, Travel, Clothing, Entertainment, Charity, and Other.
+            </p>
+          </article>
+
+          <article class="luxury-card rounded-2xl p-7 reveal">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-5 border" style="border-color: var(--gold); background: var(--surface-2); color: var(--burgundy-light); font-weight: 700;">03</div>
+            <h3 class="font-display text-xl font-bold mb-2" style="color: var(--ink);">Spending Tracker &amp; Budget Overview</h3>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+              Log every purchase by date, description, and amount so you always know your total spent and remaining balance at a glance.
+            </p>
+          </article>
+
+          <article class="luxury-card rounded-2xl p-7 reveal">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-5 border" style="border-color: var(--gold); background: var(--surface-2); color: var(--burgundy-light); font-weight: 700;">04</div>
+            <h3 class="font-display text-xl font-bold mb-2" style="color: var(--ink);">Money-Saving Tips &amp; Holiday Goals</h3>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+              Actionable checklists to avoid impulse buys, compare prices, shop early, and stay focused on what matters most.
+            </p>
+          </article>
+
+          <article class="luxury-card rounded-2xl p-7 reveal">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-5 border" style="border-color: var(--gold); background: var(--surface-2); color: var(--burgundy-light); font-weight: 700;">05</div>
+            <h3 class="font-display text-xl font-bold mb-2" style="color: var(--ink);">Full Holiday Organization</h3>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+              Dedicated planning pages for gift lists, meal planning, shopping schedules, family traditions, and holiday to-dos across all 31 pages.
+            </p>
+          </article>
+
+          <article class="luxury-card rounded-2xl p-7 reveal">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-5 border" style="border-color: var(--gold); background: var(--surface-2); color: var(--burgundy-light); font-weight: 700;">06</div>
+            <h3 class="font-display text-xl font-bold mb-2" style="color: var(--ink);">End-of-Season Reflection Pages</h3>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+              Capture your favorite memories, write your Christmas reflections, and set grateful intentions for next year.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREVIEW SHOWCASE -->
+    <section id="preview" class="py-20 px-5" style="background: var(--bg-alt);">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="ornament-line mb-3">A Glimpse Inside</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mb-4" style="color: var(--ink);">
+            Beautifully Crafted Pages for Reflection &amp; Order
+          </h2>
+          <p class="font-serif-lux text-xl" style="color: var(--ink-muted);">
+            Every page blends burgundy, blush, and gold elegance with practical worksheets you will actually use.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+          <!-- Dashboard Preview Card -->
+          <div class="dashboard-mock rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between border-b pb-4 mb-5" style="border-color: rgba(91, 14, 20, 0.2);">
+                <div>
+                  <p class="font-script text-3xl" style="color: #6b1118;">Christmas</p>
+                  <p class="font-display text-xs tracking-[0.28em] font-semibold" style="color: #4a0a0f;">BUDGET PLANNER</p>
+                </div>
+                <span class="text-[10px] uppercase tracking-widest px-3 py-1 rounded-full" style="background: #5b0e14; color: #f3d793;">Plan • Budget • Shop • Celebrate</span>
+              </div>
+
+              <div class="grid grid-cols-3 gap-3 mb-5 text-xs">
+                <div class="rounded-xl p-3" style="background: #fce4e5; border: 1px solid rgba(197,155,77,0.5);">
+                  <p class="font-semibold text-[10px] uppercase tracking-wider opacity-70">Total Budget</p>
+                  <p class="font-display text-base font-bold mt-1">Planned</p>
+                </div>
+                <div class="rounded-xl p-3" style="background: #fce4e5; border: 1px solid rgba(197,155,77,0.5);">
+                  <p class="font-semibold text-[10px] uppercase tracking-wider opacity-70">Deadline</p>
+                  <p class="font-display text-base font-bold mt-1">Dec 24</p>
+                </div>
+                <div class="rounded-xl p-3" style="background: #fce4e5; border: 1px solid rgba(197,155,77,0.5);">
+                  <p class="font-semibold text-[10px] uppercase tracking-wider opacity-70">Savings Goal</p>
+                  <p class="font-display text-base font-bold mt-1">On Track</p>
+                </div>
+              </div>
+
+              <div class="rounded-2xl overflow-hidden border mb-4" style="border-color: rgba(91,14,20,0.2);">
+                <div class="px-4 py-2.5 font-display text-sm font-bold" style="background: #5b0e14; color: #f6e2b3;">
+                  Expense Categories
+                </div>
+                <div class="grid grid-cols-4 text-[11px] font-semibold px-4 py-2" style="background: #f5c6c8; color: #4a0a0f;">
+                  <span>Category</span><span>Planned</span><span>Actual</span><span>Difference</span>
+                </div>
+                <div class="divide-y text-xs" style="border-color: rgba(91,14,20,0.12); background: #fff7f6;">
+                  <div class="grid grid-cols-4 px-4 py-2"><span>🎁 Gifts</span><span>—</span><span>—</span><span>—</span></div>
+                  <div class="grid grid-cols-4 px-4 py-2"><span>🎄 Decorations</span><span>—</span><span>—</span><span>—</span></div>
+                  <div class="grid grid-cols-4 px-4 py-2"><span>🍽️ Food &amp; Drinks</span><span>—</span><span>—</span><span>—</span></div>
+                  <div class="grid grid-cols-4 px-4 py-2"><span>🚗 Travel</span><span>—</span><span>—</span><span>—</span></div>
+                  <div class="grid grid-cols-4 px-4 py-2"><span>❤️ Charity</span><span>—</span><span>—</span><span>—</span></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs italic text-center opacity-75" style="color: #4a0a0f;">
+              Includes Budget Overview, Spending Tracker, Money-Saving Tips &amp; Goals checklists.
+            </p>
+          </div>
+
+          <!-- Reflection Page Preview Card -->
+          <div class="reflection-sheet rounded-3xl p-6 sm:p-9 flex flex-col justify-between reveal">
+            <div class="text-center">
+              <p class="font-script text-4xl mb-2" style="color: #b88a3d;">Thank You for Planning With Us!</p>
+              <p class="font-serif-lux text-sm italic max-w-md mx-auto mb-6" style="color: #4d1e22;">
+                May your Christmas be filled with love, joy, and beautiful moments — without the stress. You planned with purpose, you gave with love, and you celebrated with a grateful heart.
+              </p>
+            </div>
+
+            <div class="space-y-5 my-2">
+              <div>
+                <p class="font-display text-sm font-bold mb-2" style="color: #4a0a0f;">🌿 My Christmas Reflections</p>
+                <div class="lined-paper"></div>
+              </div>
+              <div>
+                <p class="font-display text-sm font-bold mb-2" style="color: #4a0a0f;">🔮 My Favorite Memory This Christmas</p>
+                <div class="lined-paper"></div>
+              </div>
+              <div>
+                <p class="font-display text-sm font-bold mb-2" style="color: #4a0a0f;">★ Looking Ahead to Next Christmas</p>
+                <ul class="text-xs space-y-1.5" style="color: #4d1e22;">
+                  <li class="flex items-center gap-2"><span class="inline-block w-3.5 h-3.5 border" style="border-color: #c59b4d;"></span> Plan holiday traditions early</li>
+                  <li class="flex items-center gap-2"><span class="inline-block w-3.5 h-3.5 border" style="border-color: #c59b4d;"></span> Try a new festive recipe</li>
+                  <li class="flex items-center gap-2"><span class="inline-block w-3.5 h-3.5 border" style="border-color: #c59b4d;"></span> Create memories with loved ones</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="text-center pt-4 border-t" style="border-color: rgba(197,155,77,0.4);">
+              <p class="font-script text-2xl" style="color: #9a722b;">Have a Blessed &amp; Merry Christmas!</p>
+              <p class="text-[10px] uppercase tracking-[0.2em] mt-1" style="color: #6b3b3f;">Made with love • LCK Productions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO IS THIS FOR -->
+    <section id="who" class="py-20 px-5">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+          <p class="ornament-line mb-3">Who This Is For</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold" style="color: var(--ink);">
+            Designed for Grateful Hearts &amp; Wise Stewards
+          </h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="luxury-card rounded-2xl p-6 flex gap-4 reveal">
+            <span class="text-2xl" style="color: var(--gold);">✦</span>
+            <div>
+              <h3 class="font-display text-lg font-bold mb-1" style="color: var(--ink);">Christian Families &amp; Individuals</h3>
+              <p class="text-sm" style="color: var(--ink-muted);">Seeking a faith-based approach to holiday planning that honors the true reason for the season.</p>
+            </div>
+          </div>
+
+          <div class="luxury-card rounded-2xl p-6 flex gap-4 reveal">
+            <span class="text-2xl" style="color: var(--gold);">✦</span>
+            <div>
+              <h3 class="font-display text-lg font-bold mb-1" style="color: var(--ink);">Budget-Conscious Shoppers</h3>
+              <p class="text-sm" style="color: var(--ink-muted);">Who want to enjoy a generous Christmas without waking up to January debt.</p>
+            </div>
+          </div>
+
+          <div class="luxury-card rounded-2xl p-6 flex gap-4 reveal">
+            <span class="text-2xl" style="color: var(--gold);">✦</span>
+            <div>
+              <h3 class="font-display text-lg font-bold mb-1" style="color: var(--ink);">Busy Organizers</h3>
+              <p class="text-sm" style="color: var(--ink-muted);">Who love beautiful, structured printables that keep gift lists, meals, and schedules stress-free.</p>
+            </div>
+          </div>
+
+          <div class="luxury-card rounded-2xl p-6 flex gap-4 reveal">
+            <span class="text-2xl" style="color: var(--gold);">✦</span>
+            <div>
+              <h3 class="font-display text-lg font-bold mb-1" style="color: var(--ink);">Anyone Shifting Focus</h3>
+              <p class="text-sm" style="color: var(--ink-muted);">From overspending to generosity, gratitude, meaningful traditions, and lasting memories.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUY CTA SECTION -->
+    <section id="buy" class="py-20 px-5" style="background: var(--burgundy-gradient); color: #fbf0dc;">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="font-script text-4xl sm:text-5xl gold-text mb-4">Start Planning With Purpose Today</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold mb-5">
+          Step Into the Holidays With Peace of Mind &amp; Financial Clarity
+        </h2>
+        <p class="font-serif-lux text-xl opacity-90 max-w-2xl mx-auto mb-9">
+          Download the <strong>Christmas Budget Planner</strong> now—31 printable pages of budget dashboards, spending trackers, checklists, and reflection sheets crafted by LCK Productions.
+        </p>
+
+        <div class="inline-flex flex-col sm:flex-row items-center gap-4">
+          <a href="https://lckproductions.gumroad.com/l/zwhujg" class="btn-gold inline-flex items-center gap-3 px-9 py-4 rounded-full text-sm uppercase tracking-widest no-underline">
+            <span>I Want This — Instant Download</span>
+            <span>•</span>
+            <span>$14</span>
+          </a>
+        </div>
+
+        <p class="text-xs uppercase tracking-[0.22em] mt-6 opacity-80">
+          High-Resolution Printable PDF • 31 Pages • Instant Digital Access
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ + POLICIES + RECEIPT + PAYMENT INFO -->
+    <section id="faq" class="py-20 px-5">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12 reveal">
+          <p class="ornament-line mb-3">Questions &amp; Store Policies</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold" style="color: var(--ink);">
+            Everything You Need to Know Before Downloading
+          </h2>
+        </div>
+
+        <div class="space-y-4">
+          <details class="luxury-card rounded-2xl p-6 group" open>
+            <summary class="font-display font-bold text-lg cursor-pointer list-none flex justify-between items-center" style="color: var(--ink);">
+              <span>What format is the Christmas Budget Planner?</span>
+              <span class="text-[var(--gold)] group-open:rotate-45 transition-transform text-xl">+</span>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed" style="color: var(--ink-muted);">
+              It is a high-resolution <strong>31-page printable PDF</strong> delivered as an instant digital download for <strong>$14</strong>. You can print it at home or at your favorite local print shop.
+            </p>
+          </details>
+
+          <details class="luxury-card rounded-2xl p-6 group">
+            <summary class="font-display font-bold text-lg cursor-pointer list-none flex justify-between items-center" style="color: var(--ink);">
+              <span>Is a physical planner shipped to me?</span>
+              <span class="text-[var(--gold)] group-open:rotate-45 transition-transform text-xl">+</span>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed" style="color: var(--ink-muted);">
+              No. This is a digital printable PDF product—no physical item will be shipped. Your file is available immediately through Gumroad upon successful payment.
+            </p>
+          </details>
+
+          <details class="luxury-card rounded-2xl p-6 group">
+            <summary class="font-display font-bold text-lg cursor-pointer list-none flex justify-between items-center" style="color: var(--ink);">
+              <span>What is your refund policy?</span>
+              <span class="text-[var(--gold)] group-open:rotate-45 transition-transform text-xl">+</span>
+            </summary>
+            <div class="mt-3 text-sm leading-relaxed space-y-2" style="color: var(--ink-muted);">
+              <p><strong>All Sales Are Final — Digital Product Policy.</strong> Because this planner is delivered as an instant digital download, all sales are final and no refunds or exchanges can be issued once the file has been accessed or downloaded.</p>
+              <p><strong>Technical Support Exception:</strong> If you encounter a download error or receive a corrupted file, please contact LCK Productions within 7 days of purchase, and we will gladly assist and provide a replacement file.</p>
+            </div>
+          </details>
+
+          <details class="luxury-card rounded-2xl p-6 group">
+            <summary class="font-display font-bold text-lg cursor-pointer list-none flex justify-between items-center" style="color: var(--ink);">
+              <span>How do I receive my receipt?</span>
+              <span class="text-[var(--gold)] group-open:rotate-45 transition-transform text-xl">+</span>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed" style="color: var(--ink-muted);">
+              Upon successful payment, Gumroad automatically emails your official payment confirmation and receipt to the email address used at checkout. Your download link is also available immediately in your Gumroad Library and confirmation screen. Please keep your receipt for your records.
+            </p>
+          </details>
+
+          <details class="luxury-card rounded-2xl p-6 group">
+            <summary class="font-display font-bold text-lg cursor-pointer list-none flex justify-between items-center" style="color: var(--ink);">
+              <span>What happens if my payment fails?</span>
+              <span class="text-[var(--gold)] group-open:rotate-45 transition-transform text-xl">+</span>
+            </summary>
+            <div class="mt-3 text-sm leading-relaxed space-y-2" style="color: var(--ink-muted);">
+              <p>If your payment does not go through, your order is not completed and <strong>no charge is made to your account</strong>. This can happen due to insufficient funds, an expired card, incorrect card details, a bank block on online purchases, or a temporary network interruption.</p>
+              <p>To complete your order, double-check your card details, try an alternative payment method, or contact your bank to authorize the transaction, then return to checkout. Your 31-page planner is delivered instantly once payment succeeds.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL BLESSING FOOTER -->
+    <footer class="py-14 px-5 text-center border-t" style="background: var(--surface); border-color: var(--border);">
+      <div class="max-w-3xl mx-auto">
+        <p class="font-script text-3xl gold-text mb-2">Have a Blessed &amp; Merry Christmas!</p>
+        <p class="font-serif-lux italic text-base mb-6" style="color: var(--ink-muted);">
+          Thank you for planning with LCK Productions. May your season be filled with love, joy, peace, and beautiful moments.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 text-xs uppercase tracking-[0.2em] mb-6" style="color: var(--ink-muted);">
+          <a href="#inside" class="hover:opacity-70">What's Inside</a>
+          <span>•</span>
+          <a href="#preview" class="hover:opacity-70">Preview</a>
+          <span>•</span>
+          <a href="#faq" class="hover:opacity-70">FAQ &amp; Refund Policy</a>
+        </div>
+        <p class="text-xs" style="color: var(--ink-muted);">
+          © LCK Productions • Christmas Budget Planner (31-Page Printable PDF) • $14
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- STICKY MOBILE BUY BAR -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 p-3 border-t backdrop-blur-md flex items-center justify-between gap-3" style="background: color-mix(in srgb, var(--surface) 94%, transparent); border-color: var(--border);">
+    <div>
+      <p class="text-[10px] uppercase tracking-widest" style="color: var(--ink-muted);">31-Page Printable PDF</p>
+      <p class="font-display font-bold text-base" style="color: var(--ink);">$14</p>
+    </div>
+    <a href="https://lckproductions.gumroad.com/l/zwhujg" class="btn-gold px-5 py-3 rounded-full text-xs uppercase tracking-widest no-underline">
+      Get Instant Access
+    </a>
+  </div>
+
+  <!-- THEME TOGGLE + SCROLL REVEAL -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById("theme-toggle");
+      var sun = document.getElementById("icon-sun");
+      var moon = document.getElementById("icon-moon");
+
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        if (theme === "dark") {
+          sun.classList.remove("hidden");
+          moon.classList.add("hidden");
+        } else {
+          sun.classList.add("hidden");
+          moon.classList.remove("hidden");
+        }
+      }
+
+      var saved = null;
+      try { saved = localStorage.getItem("lck-theme"); } catch (e) {}
+      if (saved === "dark" || saved === "light") {
+        applyTheme(saved);
+      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        applyTheme("dark");
+      }
+
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          applyTheme(next);
+          try { localStorage.setItem("lck-theme", next); } catch (e) {}
+        });
+      }
+
+      var reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach(function (el) { io.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add("visible"); });
+      }
+    })();
+  </script>
+</body>
+</html>
